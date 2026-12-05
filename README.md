@@ -1,5 +1,7 @@
 # batch-record-reviewer
 
+[![ci](https://github.com/andrew-myers-collab/batch-record-reviewer/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/batch-record-reviewer/actions/workflows/ci.yml)
+
 ## Problem
 
 A reviewer of an electronic batch record must read every entry to find the few that matter: a missing value, a value out of limits, a step done out of order, or a signature by the wrong person or at the wrong time. This tool reads a batch record export (CSV) and its master template (JSON), runs a fixed list of checks, and prints only the exceptions with their location. The reviewer can then spend time on those exceptions. A person reviews the record and makes the release decision; the tool does not.
