@@ -1,0 +1,229 @@
+{
+  "template_id": "MBR-DEMO-01",
+  "rev": "3",
+  "steps": [
+    {
+      "step_id": "S010",
+      "seq": 10,
+      "name": "Line clearance",
+      "max_minutes": 30,
+      "entries": [
+        {
+          "entry_id": "E011",
+          "label": "Line clear of previous product",
+          "type": "check",
+          "required": true
+        },
+        {
+          "entry_id": "E012",
+          "label": "Previous batch documents removed",
+          "type": "check",
+          "required": true
+        }
+      ],
+      "signatures": {
+        "performed": [
+          "operator"
+        ],
+        "verified": [
+          "supervisor"
+        ]
+      }
+    },
+    {
+      "step_id": "S020",
+      "seq": 20,
+      "name": "Weigh",
+      "max_minutes": 30,
+      "entries": [
+        {
+          "entry_id": "E021",
+          "label": "Active weight",
+          "type": "number",
+          "unit": "kg",
+          "low": 9.8,
+          "high": 10.2,
+          "alert_low": 9.9,
+          "alert_high": 10.1,
+          "required": true
+        },
+        {
+          "entry_id": "E022",
+          "label": "Scale ID",
+          "type": "text",
+          "required": true
+        },
+        {
+          "entry_id": "E023",
+          "label": "Room temperature",
+          "type": "number",
+          "unit": "degC",
+          "low": 15.0,
+          "high": 25.0,
+          "alert_low": 18.0,
+          "alert_high": 24.0,
+          "required": true
+        }
+      ],
+      "signatures": {
+        "performed": [
+          "operator",
+          "supervisor"
+        ],
+        "verified": [
+          "supervisor",
+          "qa"
+        ]
+      }
+    },
+    {
+      "step_id": "S030",
+      "seq": 30,
+      "name": "Mix",
+      "max_minutes": 45,
+      "entries": [
+        {
+          "entry_id": "E031",
+          "label": "Mix temperature",
+          "type": "number",
+          "unit": "degC",
+          "low": 20.0,
+          "high": 25.0,
+          "alert_low": 21.0,
+          "alert_high": 24.0,
+          "required": true
+        },
+        {
+          "entry_id": "E032",
+          "label": "Mix speed",
+          "type": "number",
+          "unit": "rpm",
+          "low": 100.0,
+          "high": 200.0,
+          "alert_low": 120.0,
+          "alert_high": 180.0,
+          "required": true
+        },
+        {
+          "entry_id": "E033",
+          "label": "Mixer setting",
+          "type": "choice",
+          "options": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "required": true
+        },
+        {
+          "entry_id": "E034",
+          "label": "Discharge temperature",
+          "type": "number",
+          "unit": "degC",
+          "low": 18.0,
+          "high": 28.0,
+          "alert_low": 19.0,
+          "alert_high": 27.0,
+          "required": true
+        }
+      ],
+      "signatures": {
+        "performed": [
+          "operator"
+        ],
+        "verified": [
+          "supervisor",
+          "qa"
+        ]
+      }
+    },
+    {
+      "step_id": "S040",
+      "seq": 40,
+      "name": "Fill line A",
+      "max_minutes": 60,
+      "entries": [
+        {
+          "entry_id": "E041",
+          "label": "Fill weight A",
+          "type": "number",
+          "unit": "g",
+          "low": 99.0,
+          "high": 101.0,
+          "alert_low": 99.5,
+          "alert_high": 100.5,
+          "required": true
+        }
+      ],
+      "signatures": {
+        "performed": [
+          "operator"
+        ],
+        "verified": []
+      }
+    },
+    {
+      "step_id": "S041",
+      "seq": 40,
+      "name": "Fill line B",
+      "max_minutes": 60,
+      "entries": [
+        {
+          "entry_id": "E042",
+          "label": "Fill weight B",
+          "type": "number",
+          "unit": "g",
+          "low": 99.0,
+          "high": 101.0,
+          "alert_low": 99.5,
+          "alert_high": 100.5,
+          "required": true
+        }
+      ],
+      "signatures": {
+        "performed": [
+          "operator"
+        ],
+        "verified": []
+      }
+    },
+    {
+      "step_id": "S050",
+      "seq": 50,
+      "name": "Inspect",
+      "max_minutes": 30,
+      "entries": [
+        {
+          "entry_id": "E051",
+          "label": "Visual inspection done",
+          "type": "check",
+          "required": true
+        },
+        {
+          "entry_id": "E052",
+          "label": "Units inspected",
+          "type": "number",
+          "unit": "count",
+          "low": 1,
+          "high": 500,
+          "required": true
+        },
+        {
+          "entry_id": "E053",
+          "label": "Inspector comment",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "signatures": {
+        "performed": [
+          "operator"
+        ],
+        "verified": [
+          "qa",
+          "supervisor"
+        ]
+      }
+    }
+  ]
+}

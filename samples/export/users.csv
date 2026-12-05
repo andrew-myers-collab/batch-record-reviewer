@@ -1,0 +1,5 @@
+user_id,display_name,roles,active_from,active_to
+U-OP-01,Demo Operator 1,operator,2026-01-01,
+U-OP-02,Demo Operator 2,operator,2026-01-01,
+U-SV-01,Demo Supervisor 1,supervisor,2026-01-01,
+U-QA-01,Demo QA Reviewer 1,qa,2025-01-01,2026-10-31
